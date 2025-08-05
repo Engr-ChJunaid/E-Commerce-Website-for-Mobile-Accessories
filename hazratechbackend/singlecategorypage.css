@@ -1,0 +1,27 @@
+.cardscontainer{
+    height: auto;
+    height: auto;
+    /* border: 2px solid red; */
+    display: grid;
+    grid-template-columns: auto auto auto auto auto;
+    background-color:rgb(243, 243, 243);
+    padding: 1em;
+    /* margin-left: 50px; */
+    /* column-gap: 30vh; */
+    row-gap: 5vh;
+    justify-items: center;
+
+}
+
+.brandlogoproductspage
+{
+    /* border: 2px solid red; */
+    background-color:rgb(40, 75, 99);
+    font-family: 'Pacifico', cursive;
+    display: flex; 
+    justify-content: center;
+    color: beige;
+    text-shadow: 0 0 5px beige ;
+    font-size: 5ch;
+    height:17vh ; 
+}

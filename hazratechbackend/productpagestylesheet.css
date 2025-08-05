@@ -1,0 +1,91 @@
+.maincontainer{
+    display: flex;
+    height: 75vh;
+    width: 120vh;
+    /* border: 2px solid red; */
+    margin: 0px auto;
+    padding: 30px; 
+}
+
+.topbrand{
+    font-family:'pacifico',cursive;
+    display: flex;
+    justify-content: center;
+    color:rgb(40, 75, 99);
+    font-size: 7ch;
+}
+
+.left{
+    display: flex;
+    height: 60vh;
+    width:  60vh;
+    margin-right: 15px;
+    /* border: 2px solid red; */
+    /* float: left; */
+
+    
+     
+}
+
+.right{
+
+    height: 75vh ;
+    width: 60vh;
+    /* border: 2px solid red; */
+}
+
+
+.topbrand{
+    font-family:'pacifico',cursive;
+    display: flex;
+    justify-content: center;
+    color:rgb(40, 75, 99);
+    font-size: 7ch;
+}
+img{
+
+    height:auto;
+    width: auto;
+}
+.prod-name{
+
+    font-family: 'Kanit', sans-serif;
+    font-size: 5ch;
+    line-height: 35px;
+    margin-top: 30px;
+
+}
+.price 
+{
+    font-family: 'Kanit', sans-serif;
+    font-size:3ch;
+    /* padding: 8px; */
+    font-weight:300;
+    color: rgb(40, 75, 99);
+    /* border: 1px solid red; */
+
+}
+.detail{
+    height: 15vh;
+    width:56vh;
+    /* overflow: auto; */
+    /* border: 1px solid red; */
+    padding: 0px 2px;
+    padding-top: 25px;
+    /* margin: auto; */
+    font-family: 'Montserrat', sans-serif;
+
+
+}
+button{
+    margin-top: 30px;
+    background-color:rgb(40, 75, 99);
+    height: 25px;
+    width: 100px;
+    color: azure;
+    border: 1px solid azure;
+    border-radius: 4px;
+
+
+    
+}
